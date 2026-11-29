@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read the purpose and accessibility statements for the Climate Change Awareness educational website.">
+  <meta name="keywords" content="site purpose, accessibility statement, climate change awareness">
+  <meta name="author" content="Elias Devoll">
+  <title>Policy & Accessibility | Climate Change Awareness</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">🌎</span><span>Climate Change <strong>Awareness</strong></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="climate.html">The Science</a><a href="effects.html">The Effects</a><a href="solutions.html">Solutions</a><a href="policy.html" aria-current="page">Policy</a>
+    </nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero"><p class="eyebrow">Website Information</p><h1>Policy & accessibility</h1><p>This page explains why the website exists and the steps taken to make its information accessible.</p></section>
+    <section class="section policy-content">
+      <article><h2>Site purpose statement</h2><p>The purpose of Climate Change Awareness is to educate visitors about climate change, its causes, and its effects on the environment and people. The website also shares practical actions that individuals and communities can take to help reduce greenhouse gas emissions and protect the environment. Its goal is to spread awareness and encourage informed, environmentally responsible choices.</p></article>
+      <article><h2>Accessibility statement</h2><p>This website is designed to be usable by people with different abilities and to work on desktop and mobile devices. Pages use clear headings, readable text, descriptive links, and consistent navigation. Images include alternative text, and the layout uses high-contrast colors. The site also includes a skip link for keyboard users and labels for form fields. Visitors should be able to navigate the site using a keyboard as well as a mouse or touch screen.</p></article>
+      <article><h2>Contact form</h2><p>.</p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-field"><label for="visitor-name">Name</label><input id="visitor-name" name="visitor-name" type="text" autocomplete="name" required></div>
+          <div class="form-field"><label for="visitor-email">Email address</label><input id="visitor-email" name="visitor-email" type="email" autocomplete="email" required></div>
+          <div class="form-field"><label for="visitor-topic">What would you like to learn about?</label><select id="visitor-topic" name="visitor-topic" required><option value="">Choose a topic</option><option>Climate science</option><option>Climate impacts</option><option>Everyday solutions</option><option>Community action</option></select></div>
+          <div class="form-field"><label for="visitor-message">Message</label><textarea id="visitor-message" name="visitor-message" rows="4" required></textarea></div>
+          <button class="button button-dark" type="submit">Submit message</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+      <article><h2>Image credits</h2><p>The Images used in this website were all taken from google around the based facts of climate change and greenhouse gases</p></article>
+      <article><h2>Information sources</h2><ul class="source-list">
+        <li>National Aeronautics and Space Administration. (n.d.). <a href="https://science.nasa.gov/climate-change/" target="_blank" rel="noopener noreferrer">Climate change</a>.</li>
+        <li>U.S. Environmental Protection Agency. (n.d.). <a href="https://www.epa.gov/climatechange-science" target="_blank" rel="noopener noreferrer">Climate change science</a>.</li>
+        <li>U.S. Environmental Protection Agency. (n.d.). <a href="https://www.epa.gov/climate-change/what-you-can-do-about-climate-change" target="_blank" rel="noopener noreferrer">What you can do about climate change</a>.</li>
+      </ul></article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><p>Climate Change Awareness</p><p>Learn • Share • Take action</p><a href="policy.html">Site purpose & accessibility</a></div></footer>
+</body>
+</html>

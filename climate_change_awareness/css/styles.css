@@ -1,0 +1,420 @@
+/* Shared stylesheet for the Climate Change Awareness student project. */
+/* Class selectors are used for specific reusable page sections and navigation states. This avoids applying the same formatting to every element of a given HTML type. */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+  background-color: #f4f6f3;
+  /* A simple local background image is used to meet the project requirement without distracting from the content. */
+  background-image: url("../images/background-pattern.svg");
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #527a55;
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.brand {
+  color: #24472a;
+  font-size: 21px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand-mark {
+  margin-right: 6px;
+}
+
+.primary-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.primary-nav a {
+  display: inline-block;
+  padding: 8px 10px;
+  color: #24472a;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.primary-nav a:hover,
+.primary-nav a[aria-current="page"] {
+  background-color: #e1ebdf;
+  text-decoration: underline;
+}
+
+.nav-toggle {
+  display: none;
+  padding: 7px 12px;
+  border: 1px solid #527a55;
+  background-color: #ffffff;
+  color: #24472a;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.hero {
+  background-color: #e5eee2;
+  border-bottom: 1px solid #cbd8c8;
+  padding: 35px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1,
+.page-hero h1 {
+  margin-top: 0;
+  color: #24472a;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.hero-art img {
+  width: 230px;
+  max-width: 100%;
+}
+
+.eyebrow {
+  color: #3d6841;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.button-row {
+  margin-top: 18px;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px 13px;
+  background-color: #35643b;
+  color: #ffffff;
+  border: 1px solid #24472a;
+  border-radius: 3px;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.button:hover {
+  background-color: #24472a;
+  color: #ffffff;
+}
+
+.text-link {
+  color: #24472a;
+  margin-left: 10px;
+}
+
+.text-link-light {
+  color: #24472a;
+}
+
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 20px;
+}
+
+.section h2,
+.policy-content h2 {
+  color: #315b35;
+  font-size: 25px;
+  margin-top: 0;
+}
+
+h3 {
+  color: #315b35;
+  margin-bottom: 8px;
+}
+
+.intro-grid,
+.split-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+.feature-band,
+.soft-section {
+  background-color: #e9eee7;
+  border-top: 1px solid #d2dbcf;
+  border-bottom: 1px solid #d2dbcf;
+  max-width: none;
+  padding-left: max(20px, calc((100% - 1000px) / 2));
+  padding-right: max(20px, calc((100% - 1000px) / 2));
+}
+
+.section-heading {
+  margin-bottom: 15px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.info-card,
+.plain-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd8c8;
+  padding: 15px;
+}
+
+.info-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background-color: #eef3ed;
+}
+
+.card-body {
+  padding-top: 10px;
+}
+
+.card-body a {
+  color: #24472a;
+  font-weight: bold;
+}
+
+.page-hero {
+  background-color: #e5eee2;
+  padding: 30px 20px;
+  border-bottom: 1px solid #cbd8c8;
+}
+
+.page-hero > * {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-hero h1 {
+  margin-bottom: 10px;
+}
+
+.page-hero p:last-child {
+  max-width: 1000px;
+}
+
+.feature-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background-color: #e9f0e9;
+  border: 1px solid #cbd8c8;
+}
+
+.narrow-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.check-list {
+  padding-left: 25px;
+}
+
+.check-list li,
+.source-list li {
+  margin-bottom: 8px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+th,
+td {
+  border: 1px solid #aebcaf;
+  padding: 10px;
+  text-align: left;
+}
+
+thead th {
+  background-color: #dce8d9;
+  color: #203f25;
+}
+
+tbody th {
+  min-width: 130px;
+}
+
+.source-note {
+  margin-top: 15px;
+}
+
+.callout {
+  background-color: #e9eee7;
+  border: 1px solid #cbd8c8;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.policy-content {
+  max-width: 900px;
+}
+
+.policy-content article {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #cbd8c8;
+}
+
+.contact-form {
+  max-width: 600px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.form-field label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+  padding: 9px;
+  border: 1px solid #899989;
+  border-radius: 3px;
+  font: inherit;
+  background-color: #ffffff;
+}
+
+.form-feedback {
+  font-weight: bold;
+  color: #24472a;
+}
+
+.site-footer {
+  background-color: #294b30;
+  color: #ffffff;
+  padding: 15px 20px;
+}
+
+.footer-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #9b5b16;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 5px;
+  background: #ffffff;
+  padding: 8px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 5px;
+}
+
+@media (max-width: 700px) {
+  .header-inner {
+    align-items: flex-start;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  /* The open class is controlled by JavaScript so the menu can be shown on small screens only. */
+  .primary-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .primary-nav.open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    padding: 8px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .hero-art img {
+    width: 180px;
+  }
+
+  .intro-grid,
+  .split-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+}
